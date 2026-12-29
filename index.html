@@ -33,8 +33,11 @@
                 <a href="https://leetcode.com/u/sahilpatel00/"><img src="https://www.svgrepo.com/show/341985/leetcode.svg" alt=""></a>
                 <a href="https://www.linkedin.com/in/sahil-patel-100a08384/"><img src="https://www.svgrepo.com/show/157006/linkedin.svg" alt=""></a>
             </div>
+            
         </div>
         <div class="mainbar">
+
+            <button id="toggleBtn">☰</button>  
             <div id="navigation">
                 <nav>
                     <a href="#about" class="active">About</a>
@@ -110,5 +113,13 @@
              </div>
         </div>
     </div>
+    <script>
+    const sidebar = document.querySelector(".sidebar");
+    const toggleBtn = document.querySelector("#toggleBtn");
+
+    toggleBtn.addEventListener("click", () => {
+        sidebar.classList.toggle("active");
+    });
+</script>   
 </body>
 </html>

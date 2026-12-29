@@ -25,13 +25,19 @@ body{
     padding: 40px;
     top: 40px;
     position: sticky;
+    overflow-y: auto;
 }
+
 .mainbar{
     background-color: #3d3e41;
     padding: 40px;
     
     border: 1px solid #626161;
     border-radius: 15px;
+}
+
+#toggleBtn {
+    display: none;
 }
 .profile{
     text-align: center;
@@ -222,4 +228,33 @@ nav a{
     color: #e0e0e0;
     font-size: 1.2rem;
     font-weight: 500;
+}
+@media screen and (max-width: 500px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .mainbar {
+        flex: 1;
+        width: 100%;
+        padding: auto;
+
+    }
+
+    #toggleBtn {
+        display: block;
+        padding: 5px 10px;
+        cursor: pointer;
+        border-radius: 25%;
+    }
+
+    .sidebar.active {
+        display: block;
+    }
+
+    .main {
+        gap: 10px;
+        margin:auto 12px auto 12px;
+    }
 }
